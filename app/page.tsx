@@ -55,7 +55,7 @@ function SocialLinks(): JSX.Element {
 
 export default function Home(): JSX.Element {
   return (
-    <div className="min-h-dvh flex items-center justify-center px-3 min-[375px]:px-4 sm:px-6 py-8 font-mono">
+    <div className="min-h-dvh flex items-center justify-center px-3 min-[400px]:px-4 sm:px-6 py-8 font-mono">
       <main className="max-w-xl w-full space-y-8 sm:space-y-8">
         <section className="flex items-center gap-4">
           <Image
@@ -82,10 +82,10 @@ export default function Home(): JSX.Element {
           making art, or playing poker ;)
         </p>
 
-        <div className="grid grid-cols-1 min-[360px]:grid-cols-2 gap-x-1.5 min-[500px]:gap-x-3 gap-y-8">
+        <div className="grid grid-cols-1 min-[360px]:grid-cols-[minmax(max-content,1fr)_1fr] gap-x-1.5 min-[500px]:gap-x-3 gap-y-8">
           <section className="space-y-2">
             <h2 className="text-xs sm:text-sm font-semibold">previously:</h2>
-            <ul className="grid gap-1.5 min-[500px]:gap-2 text-gray-600 text-[11px] min-[500px]:text-xs sm:text-sm">
+            <ul className="grid gap-1.5 min-[500px]:gap-2 text-gray-600 text-[11px] max-[374px]:text-[10.5px] min-[500px]:text-xs sm:text-sm">
               <li className="rounded-md border border-gray-200 px-1.5 min-[500px]:px-2.5 py-1">
                 <span className="inline-block w-[calc(1em+6px)]">
                   <SiDoordash aria-hidden className="inline-block align-[-0.1em] text-[#FF3008]" />
@@ -97,7 +97,7 @@ export default function Home(): JSX.Element {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  doordash<span className="max-[499px]:hidden"> ai</span>
+                  doordash ai
                 </Link>
               </li>
               <li className="rounded-md border border-gray-200 px-1.5 min-[500px]:px-2.5 py-1">
@@ -129,7 +129,7 @@ export default function Home(): JSX.Element {
 
           <section className="space-y-2">
             <h2 className="text-xs sm:text-sm font-semibold">highlights:</h2>
-            <ul className="grid gap-1.5 min-[500px]:gap-2 text-gray-600 text-[11px] min-[500px]:text-xs sm:text-sm">
+            <ul className="grid gap-1.5 min-[500px]:gap-2 text-gray-600 text-[11px] max-[374px]:text-[10.5px] min-[500px]:text-xs sm:text-sm">
               <li className="rounded-md border border-gray-200 px-1.5 min-[500px]:px-2.5 py-1">
                 <span className="inline-block w-[calc(1em+6px)]">
                   <LuAward aria-hidden className="inline-block align-[-0.1em] text-gray-900" />
