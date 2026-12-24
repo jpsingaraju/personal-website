@@ -3,6 +3,13 @@ import Link from "next/link";
 const log = [
   {
     date: "2026",
+    href: "https://x.com/jpsingaraju/status/2080726262625276193",
+    name: "hangry",
+    desc: 'order food home with "hey, siri"',
+    external: true,
+  },
+  {
+    date: "2026",
     href: "https://slato.app",
     name: "slato",
     desc: "ai slides maker + editor",
@@ -184,20 +191,7 @@ export default function BuildLog(): JSX.Element {
           </div>
         </header>
 
-        <div className="space-y-4 text-xs sm:text-sm text-gray-700">
-          <p>
-            This log documents my journey as a builder. I just love finding
-            problems, building solutions, and shipping them. I have a huge list
-            of ideas in my notes app that I slowly work through. Whether
-            it&apos;s a side quest or a hackathon build, it&apos;ll end up here.
-          </p>
-          <p className="text-xs text-gray-500 italic pt-1">
-            I've gone through and highlighted my most memorable, favorite
-            builds!
-          </p>
-        </div>
-
-        <div className="pb-12 pt-8">
+        <div className="pb-12">
           <div className="space-y-6">
             {years.map((year) => (
               <div key={year}>

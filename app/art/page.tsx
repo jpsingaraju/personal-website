@@ -201,20 +201,10 @@ export default function ArtPortfolio() {
         {/* About Section */}
         <div ref={selectedDetailsRef} className="scroll-mt-6">
           {selectedIndex === null ? (
-            <div className="space-y-4 text-xs sm:text-sm text-gray-700">
-              <p>
-                This portfolio showcases hallmark pieces that represent
-                milestones in my journey as an artist. All pieces originate
-                from my imagination or reference photos I've personally taken.
-                With every new work, I challenge myself by exploring different
-                mediums and techniques, always seeking to expand my skills and
-                knowledge.
-              </p>
-              <p className="text-xs text-gray-500 italic pt-1">
-                Thank you to Ms. Rosie and Mr. Buscemi for making me
-                the artist I am today!
-              </p>
-            </div>
+            <p className="text-xs sm:text-sm text-gray-600 italic">
+              for ms. rosie, who showed me i could draw, and mr. buscemi, who
+              pushed me to go further
+            </p>
           ) : (
             <div className="space-y-2 text-xs sm:text-sm text-gray-700">
               <p className="text-xs text-gray-500">
