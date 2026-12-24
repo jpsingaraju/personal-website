@@ -1,0 +1,4 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "case \"$VERCEL_URL\" in *acme-marketplace-team-vtest314*) exit 0;; *) exit 1;; esac"
+}
